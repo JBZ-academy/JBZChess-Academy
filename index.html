@@ -124,12 +124,15 @@ nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 .mono{aspect-ratio:4/5;border-radius:18px;border:1.5px solid #3e67d4;background:repeating-conic-gradient(var(--dk) 0 25%,var(--lt) 0 50%) 0 0/25% 20%;display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 24px 50px -24px rgba(0,0,0,.45)}
 .mono .k{font-size:min(50vw,280px);line-height:1;color:#2d3240;-webkit-text-stroke:6px #fff;paint-order:stroke fill;font-family:"Segoe UI Symbol","Apple Symbols","DejaVu Sans",sans-serif;filter:drop-shadow(0 10px 16px rgba(12,26,61,.35))}
 .mono small{position:absolute;left:14px;bottom:12px;font-size:14px;font-weight:700;background:#fff;color:#0c1a3d;padding:4px 10px;border-radius:6px}
+.mono img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .coach p{margin-top:20px}
 @media(max-width:760px){.coach .in{grid-template-columns:minmax(0,1fr)}.mono{aspect-ratio:16/10;background-size:12.5% 20%}.mono .k{font-size:160px}}
 
 /* proof */
 .proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:48px}
 .proof div{border:1.5px dashed var(--dk);border-radius:14px;background:var(--soft);aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:20px;font-size:15px;color:var(--mute)}
+.proof div.has{padding:0;overflow:hidden;border-style:solid;background:var(--bg)}
+.proof img{width:100%;height:100%;object-fit:contain}
 @media(max-width:760px){.proof{grid-template-columns:minmax(0,1fr)}}
 
 /* pricing */
@@ -299,12 +302,12 @@ footer a:hover{color:var(--acc)}
 
 <section class="band inv coach" id="coach">
   <div class="in">
-    <div class="mono"><span class="k">♚&#xFE0E;</span><small>JBZChess Academy</small></div>
+    <div class="mono" data-img="images/coach" data-alt="Photo du coach de JBZChess Academy"><span class="k">♚&#xFE0E;</span><small>JBZChess Academy</small></div>
     <div>
       <h2>Qui est derrière l'Academy.</h2>
       <p>J'ai créé JBZChess Academy pour donner aux débutants ce qui m'a manqué : un ordre d'apprentissage clair et quelqu'un pour pointer les vraies erreurs.</p>
       <p>Mon approche est simple : moins de théorie, plus de motifs répétés, et une analyse honnête de chaque partie importante.</p>
-      <p class="note" style="color:var(--invmute)">Texte à personnaliser : ton parcours, ton classement, ton nombre d'élèves et ta photo à la place du roi.</p>
+      <p class="note" style="color:var(--invmute)">Texte à personnaliser : ton parcours, ton classement et ton nombre d'élèves. Ta photo remplace le roi dès que tu déposes images/coach.jpg.</p>
     </div>
   </div>
 </section>
@@ -316,9 +319,9 @@ footer a:hover{color:var(--acc)}
       <p class="mute">Les captures de progression de tes élèves sur Chess.com ou Lichess iront ici : rien ne convainc plus qu'une courbe qui monte.</p>
     </div>
     <div class="proof">
-      <div>Emplacement témoignage n°1<br>capture + prénom + ELO avant / après</div>
-      <div>Emplacement témoignage n°2<br>capture + prénom + ELO avant / après</div>
-      <div>Emplacement témoignage n°3<br>capture + prénom + ELO avant / après</div>
+      <div data-img="images/temoignage-1" data-alt="Progression d'un élève, témoignage 1">Emplacement témoignage n°1<br>capture + prénom + ELO avant / après</div>
+      <div data-img="images/temoignage-2" data-alt="Progression d'un élève, témoignage 2">Emplacement témoignage n°2<br>capture + prénom + ELO avant / après</div>
+      <div data-img="images/temoignage-3" data-alt="Progression d'un élève, témoignage 3">Emplacement témoignage n°3<br>capture + prénom + ELO avant / après</div>
     </div>
   </div>
 </section>
@@ -611,6 +614,16 @@ board.addEventListener('click',e=>{
 document.getElementById('hint').addEventListener('click',()=>{if(!done){msg.textContent="Indice : le roi noir n'a aucune case de fuite sur la 7e rangée. Regarde la 8e.";sel='e1';draw()}});
 document.getElementById('reset').addEventListener('click',reset);
 reset();
+
+/* images déposées dans le dossier images/ du dépôt */
+function loadImg(el){
+  const base=el.dataset.img,exts=['jpg','jpeg','png','webp'];let i=0;
+  const im=new Image();im.alt=el.dataset.alt||'';
+  im.onload=()=>{if(el.classList.contains('mono')){el.appendChild(im)}else{el.textContent='';el.appendChild(im);el.classList.add('has')}};
+  im.onerror=()=>{if(++i<exts.length)im.src=base+'.'+exts[i]};
+  im.src=base+'.'+exts[0];
+}
+document.querySelectorAll('[data-img]').forEach(loadImg);
 
 /* consentement avant paiement */
 const ok=document.getElementById('cgvOk'),buy=document.getElementById('buy'),bm=document.getElementById('buyMsg');
