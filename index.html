@@ -347,7 +347,7 @@ footer a:hover{color:var(--acc)}
   <div class="in">
     <div class="head">
       <h2>Une offre. Tout inclus.</h2>
-      <p class="mute">Pas de formule à choisir, pas d'option cachée. Tu as accès à toute la méthode et à tout le suivi pour un paiement unique.</p>
+      <p class="mute">Pas de formule à choisir, pas d'option cachée. Tu as accès à toute la méthode et je t'accompagne à vie, pour un paiement unique.</p>
     </div>
     <div class="offer">
       <div>
@@ -445,7 +445,7 @@ footer a:hover{color:var(--acc)}
     <li>des contenus numériques : les vidéos des 4 paliers (de 0 à 1200 Elo), une banque d'exercices et deux répertoires d'ouverture ;</li>
     <li>des services d'accompagnement : une séance hebdomadaire d'analyse de parties en groupe, en direct (le vendredi de 21h30 à 23h), un tournoi hebdomadaire entre membres doté de récompenses, et l'accès à un groupe privé d'élèves.</li>
   </ul>
-  <p>Les contenus numériques et leurs mises à jour sont accessibles à vie, c'est-à-dire tant que l'Academy est exploitée. Les services d'accompagnement sont accessibles pendant <span class="b">durée, au minimum 3 mois</span> à compter de l'achat. L'accès est personnel et ne peut être ni partagé ni cédé.</p>
+  <p>Les contenus numériques, leurs mises à jour et les services d'accompagnement sont accessibles à vie, c'est-à-dire tant que l'Academy est exploitée, à compter de l'achat. L'accès est personnel et ne peut être ni partagé ni cédé.</p>
 
   <h2>3. Prix</h2>
   <p>Le prix de l'offre est de 97 € TTC, payable en une seule fois. <span class="b">Mention TVA : « TVA non applicable, art. 293 B du CGI » ou taux applicable</span>. Le prix applicable est celui affiché au moment de la commande.</p>
@@ -580,7 +580,7 @@ const mods=[
 ];
 document.getElementById('mods').innerHTML=mods.map(m=>`<div><span class="k">${m[0]}</span><h3>${m[1]}</h3><p class="mute">${m[2]}</p></div>`).join('');
 
-const incl=["Les 4 paliers vidéo, de 0 à 1200","La banque d'exercices par motif","2 répertoires d'ouverture","L'analyse de parties en groupe du vendredi","Les tournois hebdomadaires avec récompenses","Le groupe privé d'élèves","Le calcul de ton palier de départ","L'accès à vie et les mises à jour"];
+const incl=["Les 4 paliers vidéo, de 0 à 1200","La banque d'exercices par motif","2 répertoires d'ouverture","L'analyse de parties en groupe du vendredi","Les tournois hebdomadaires avec récompenses","Le groupe privé d'élèves","Le calcul de ton palier de départ","L'accompagnement et les mises à jour à vie"];
 document.getElementById('incl').innerHTML=incl.map(x=>`<li><span>✓\uFE0E</span>${x}</li>`).join('');
 
 const faq=[
@@ -591,6 +591,7 @@ const faq=[
   ["Comment fonctionne l'analyse de mes parties ?","Chaque vendredi, de 21h30 à 23h, j'analyse en direct les parties des membres. Tu peux proposer la tienne, et tout le monde profite des explications : on apprend autant des erreurs des autres que des siennes."],
   ["Comment se passent les tournois ?","Chaque semaine, un tournoi réunit les membres de l'Academy pour s'entraîner entre nous, en conditions réelles. Des récompenses sont à gagner."],
   ["Et si je ne progresse pas ?","Tu es remboursé. Si ton classement Elo n'a pas augmenté au bout de 3 mois alors que tu as regardé toutes les vidéos et participé aux séances d'analyse du vendredi et aux tournois, on te rembourse les 97 €. Les conditions détaillées sont dans les CGV."],
+  ["Combien de temps dure l'accompagnement ?","À vie. Un seul paiement de 97 €, et tu gardes l'accès aux vidéos, aux exercices, aux analyses du vendredi, aux tournois et au groupe, sans abonnement. La garantie de remboursement, elle, se joue sur les 3 premiers mois."],
   ["Comment se passe le paiement ?","En une seule fois, par carte bancaire, sur la page sécurisée de Stripe. Tu reçois ensuite tes accès par e-mail."]
 ];
 document.getElementById('faqList').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
