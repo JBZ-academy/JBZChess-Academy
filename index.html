@@ -231,7 +231,7 @@ footer a:hover{color:var(--acc)}
       <div class="facts">
         <div><strong>4</strong><span>paliers de progression</span></div>
         <div><strong>30 min</strong><span>d'entraînement par jour</span></div>
-        <div><strong>1:1</strong><span>analyse de tes parties</span></div>
+        <div><strong>Vendredi</strong><span>analyse de parties en groupe</span></div>
       </div>
     </div>
 
@@ -371,7 +371,7 @@ footer a:hover{color:var(--acc)}
     <div class="seal"><span><b>3</b>mois</span></div>
     <div>
       <h2>Tu progresses, ou tu es remboursé.</h2>
-      <p style="margin-top:18px;max-width:38em">Suis le programme pendant 3 mois : regarde toutes les vidéos, participe aux cours et aux tournois de l'Academy. Si ton classement Elo n'a pas augmenté au bout de 3 mois, on te rembourse les 97 €.</p>
+      <p style="margin-top:18px;max-width:38em">Suis le programme pendant 3 mois : regarde toutes les vidéos, participe aux séances d'analyse du vendredi et aux tournois de l'Academy. Si ton classement Elo n'a pas augmenté au bout de 3 mois, on te rembourse les 97 €.</p>
       <p class="note mute">Conditions détaillées à l'article 6 des <a href="#cgv">CGV</a>.</p>
     </div>
   </div>
@@ -443,7 +443,7 @@ footer a:hover{color:var(--acc)}
   <p>L'offre comprend :</p>
   <ul>
     <li>des contenus numériques : les vidéos des 4 paliers (de 0 à 1200 Elo), une banque d'exercices et deux répertoires d'ouverture ;</li>
-    <li>des services d'accompagnement : l'analyse des parties du client, un cours en direct hebdomadaire, des tournois organisés par l'Academy et l'accès à un groupe privé d'élèves.</li>
+    <li>des services d'accompagnement : une séance hebdomadaire d'analyse de parties en groupe, en direct (le vendredi de 21h30 à 23h), un tournoi hebdomadaire entre membres doté de récompenses, et l'accès à un groupe privé d'élèves.</li>
   </ul>
   <p>Les contenus numériques et leurs mises à jour sont accessibles à vie, c'est-à-dire tant que l'Academy est exploitée. Les services d'accompagnement sont accessibles pendant <span class="b">durée, au minimum 3 mois</span> à compter de l'achat. L'accès est personnel et ne peut être ni partagé ni cédé.</p>
 
@@ -472,10 +472,10 @@ footer a:hover{color:var(--acc)}
   <p><strong>Conditions, cumulatives.</strong> Pendant ces 3 mois, le client doit avoir :</p>
   <ul>
     <li>regardé l'intégralité des vidéos du programme ;</li>
-    <li>participé aux cours en direct organisés par l'Academy ;</li>
+    <li>participé aux séances d'analyse de parties du vendredi ;</li>
     <li>participé aux tournois organisés par l'Academy.</li>
   </ul>
-  <p>Le respect de ces conditions est vérifié à partir des données de suivi de la plateforme et des feuilles de présence aux cours et aux tournois.</p>
+  <p>Le respect de ces conditions est vérifié à partir des données de suivi de la plateforme et des feuilles de présence aux séances et aux tournois.</p>
   <p><strong>Mise en œuvre.</strong> La demande est adressée par e-mail à <a href="mailto:contact.jbz.chess@gmail.com">contact.jbz.chess@gmail.com</a> dans les 15 jours suivant la fin de la période de 3 mois, en indiquant le pseudo du compte déclaré. Si les conditions sont remplies, le remboursement est effectué dans les 14 jours, par le même moyen de paiement, et l'accès à l'Academy prend fin. La garantie s'applique une seule fois par client.</p>
   <p><strong>Garant.</strong> Le vendeur identifié dans les mentions légales. La garantie s'applique à toute commande passée sur le site, quel que soit le pays du client.</p>
   <p>Cette garantie commerciale ne prive pas le client de la garantie légale de conformité décrite à l'article 7.</p>
@@ -507,7 +507,7 @@ footer a:hover{color:var(--acc)}
   <h2>Données collectées</h2>
   <ul>
     <li>Identité et contact : nom, prénom, adresse e-mail.</li>
-    <li>Données d'échecs : pseudo Chess.com ou Lichess, classement, parties envoyées pour analyse, présence aux cours et tournois.</li>
+    <li>Données d'échecs : pseudo Chess.com ou Lichess, classement, parties proposées pour analyse, présence aux séances et aux tournois.</li>
     <li>Données de paiement : traitées directement par Stripe. Le vendeur n'a pas accès aux numéros de carte.</li>
   </ul>
 
@@ -574,13 +574,13 @@ const mods=[
   ["4","paliers vidéo","Des leçons courtes, dans l'ordre, avec un objectif clair à chaque étape."],
   ["+500","exercices","Des positions classées par motif et par niveau pour automatiser la tactique."],
   ["2","répertoires","Une ouverture avec les blancs, une défense avec les noirs, prêtes à jouer."],
-  ["1:1","analyse de parties","Tu envoies tes parties, je te dis quelles erreurs corriger en priorité."],
-  ["Live","chaque semaine","Une session en direct pour poser tes questions et jouer des positions."],
+  ["Ven. 21h30","analyse de parties en groupe","Chaque vendredi, de 21h30 à 23h, j'analyse en direct les parties des membres. Tu comprends tes erreurs et celles des autres."],
+  ["Tournois","entre membres chaque semaine","Un tournoi par semaine pour s'entraîner entre nous, en conditions réelles. Des récompenses sont à la clé."],
   ["24/7","groupe privé","Une communauté d'élèves au même niveau pour s'entraîner et rester motivé."]
 ];
 document.getElementById('mods').innerHTML=mods.map(m=>`<div><span class="k">${m[0]}</span><h3>${m[1]}</h3><p class="mute">${m[2]}</p></div>`).join('');
 
-const incl=["Les 4 paliers vidéo, de 0 à 1200","La banque d'exercices par motif","2 répertoires d'ouverture","L'analyse de tes parties","Le live hebdomadaire","Le groupe privé d'élèves","Le calcul de ton palier de départ","L'accès à vie et les mises à jour"];
+const incl=["Les 4 paliers vidéo, de 0 à 1200","La banque d'exercices par motif","2 répertoires d'ouverture","L'analyse de parties en groupe du vendredi","Les tournois hebdomadaires avec récompenses","Le groupe privé d'élèves","Le calcul de ton palier de départ","L'accès à vie et les mises à jour"];
 document.getElementById('incl').innerHTML=incl.map(x=>`<li><span>✓\uFE0E</span>${x}</li>`).join('');
 
 const faq=[
@@ -588,8 +588,9 @@ const faq=[
   ["Combien de temps faut-il par jour ?","Environ 30 minutes : une leçon courte, une série d'exercices et, si possible, une partie. La régularité compte plus que la durée."],
   ["En combien de temps vais-je atteindre 1200 ?","Ça dépend de ton point de départ et de ta régularité. Le programme est découpé en paliers pour que tu voies où tu en es chaque semaine."],
   ["Chess.com ou Lichess ?","Les deux fonctionnent. Les exercices et les conseils s'appliquent quel que soit le site sur lequel tu joues."],
-  ["Comment fonctionne l'analyse de mes parties ?","Tu m'envoies le lien de ta partie depuis ton espace élève. Tu reçois un retour sur les deux ou trois erreurs qui te coûtent le plus de points."],
-  ["Et si je ne progresse pas ?","Tu es remboursé. Si ton classement Elo n'a pas augmenté au bout de 3 mois alors que tu as regardé toutes les vidéos et participé aux cours et aux tournois, on te rembourse les 97 €. Les conditions détaillées sont dans les CGV."],
+  ["Comment fonctionne l'analyse de mes parties ?","Chaque vendredi, de 21h30 à 23h, j'analyse en direct les parties des membres. Tu peux proposer la tienne, et tout le monde profite des explications : on apprend autant des erreurs des autres que des siennes."],
+  ["Comment se passent les tournois ?","Chaque semaine, un tournoi réunit les membres de l'Academy pour s'entraîner entre nous, en conditions réelles. Des récompenses sont à gagner."],
+  ["Et si je ne progresse pas ?","Tu es remboursé. Si ton classement Elo n'a pas augmenté au bout de 3 mois alors que tu as regardé toutes les vidéos et participé aux séances d'analyse du vendredi et aux tournois, on te rembourse les 97 €. Les conditions détaillées sont dans les CGV."],
   ["Comment se passe le paiement ?","En une seule fois, par carte bancaire, sur la page sécurisée de Stripe. Tu reçois ensuite tes accès par e-mail."]
 ];
 document.getElementById('faqList').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
