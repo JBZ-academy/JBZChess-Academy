@@ -5,7 +5,8 @@ d'avoir **exactement** ces noms (format .jpg, .png ou .webp) :
 
 | Fichier            | Où il apparaît                       | Format conseillé                       |
 |--------------------|--------------------------------------|----------------------------------------|
-| `coach.jpg`        | Section « Qui est derrière l'Academy » | Photo portrait, 4:5, environ 800 × 1000 px |
+| `classement-rapide.webp` | Section « Qui suis-je ? » (déjà en place) | Capture de la courbe de classement |
+| `coach.jpg`        | Section « Qui suis-je ? », en rond à côté du titre | Photo carrée, visage centré, environ 400 × 400 px |
 | `temoignage-1.jpg` | Section « Ils ont franchi les paliers », carte 1 | Capture de progression, 4:3, environ 1200 × 900 px |
 | `temoignage-2.jpg` | Carte 2                              | Idem                                   |
 | `temoignage-3.jpg` | Carte 3                              | Idem                                   |
