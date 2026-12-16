@@ -7,8 +7,8 @@ d'avoir **exactement** ces noms (format .jpg, .png ou .webp) :
 |--------------------|--------------------------------------|----------------------------------------|
 | `classement-rapide.webp` | Section « Qui suis-je ? » (déjà en place) | Capture de la courbe de classement |
 | `coach.jpg`        | Section « Qui suis-je ? », en rond à côté du titre | Photo carrée, visage centré, environ 400 × 400 px |
-| `temoignage-1.jpg` | Section « Ils ont franchi les paliers », carte 1 | Capture de progression, 4:3, environ 1200 × 900 px |
-| `temoignage-2.jpg` | Carte 2                              | Idem                                   |
+| `progression-anna.webp` | Témoignage d'Anna (déjà en place)  | Capture de sa courbe de classement     |
+| `temoignage-2.jpg` | Section « Ils ont franchi les paliers », carte 2 | Capture de progression, 4:3, environ 1200 × 900 px |
 | `temoignage-3.jpg` | Carte 3                              | Idem                                   |
 
 Tant qu'une image manque, le site garde l'emplacement prévu à sa place.

@@ -138,7 +138,16 @@ nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 @media(max-width:860px){.coach .in{grid-template-columns:minmax(0,1fr)}}
 
 /* proof */
-.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:48px}
+.tcard{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:48px;background:var(--soft);border-radius:20px;padding:clamp(20px,3.5vw,48px)}
+.tcard figure{margin:0}
+.tcard img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 24px 50px -24px rgba(12,26,61,.5)}
+.tcard figcaption{font-size:14px;color:var(--mute);margin-top:10px}
+.tcard blockquote{margin:0;font-size:clamp(21px,2.3vw,30px);line-height:1.35;font-weight:700}
+.tcard blockquote::before{content:"\201C";display:block;font-size:80px;line-height:.7;color:var(--dk)}
+.tcard .by{margin-top:22px;font-size:16px;color:var(--mute)}
+.tcard .by b{color:var(--ink)}
+@media(max-width:760px){.tcard{grid-template-columns:minmax(0,1fr)}.tcard figure{max-width:380px}}
+.proof{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
 .proof div{border:1.5px dashed var(--dk);border-radius:14px;background:var(--soft);aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:20px;font-size:15px;color:var(--mute)}
 .proof div.has{padding:0;overflow:hidden;border-style:solid;background:var(--bg)}
 .proof img{width:100%;height:100%;object-fit:contain}
@@ -333,10 +342,19 @@ footer a:hover{color:var(--acc)}
   <div class="in">
     <div class="head" style="margin-bottom:0">
       <h2>Ils ont franchi les paliers.</h2>
-      <p class="mute">Les captures de progression de tes élèves sur Chess.com ou Lichess iront ici : rien ne convainc plus qu'une courbe qui monte.</p>
+      <p class="mute">Ce que disent les membres de l'Academy, avec leur vraie courbe de classement.</p>
+    </div>
+    <div class="tcard">
+      <figure>
+        <img src="images/progression-anna.webp" width="800" height="881" loading="lazy" alt="Classement d'Anna en parties rapides : 1375, en hausse de 49 points sur une semaine, du 5 au 12 décembre.">
+        <figcaption>Le classement d'Anna en parties rapides : +49 points en une semaine.</figcaption>
+      </figure>
+      <div>
+        <blockquote>Merci beaucoup pour l'accompagnement ! J'ai atteint les 1100 Elo, je fais beaucoup moins d'erreurs bêtes et je commence enfin à avoir de vraies idées de plan quand je joue.</blockquote>
+        <p class="by"><b>Anna</b>, élève de l'Academy</p>
+      </div>
     </div>
     <div class="proof">
-      <div data-img="images/temoignage-1" data-alt="Progression d'un élève, témoignage 1">Emplacement témoignage n°1<br>capture + prénom + ELO avant / après</div>
       <div data-img="images/temoignage-2" data-alt="Progression d'un élève, témoignage 2">Emplacement témoignage n°2<br>capture + prénom + ELO avant / après</div>
       <div data-img="images/temoignage-3" data-alt="Progression d'un élève, témoignage 3">Emplacement témoignage n°3<br>capture + prénom + ELO avant / après</div>
     </div>
