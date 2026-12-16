@@ -147,11 +147,6 @@ nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 .tcard .by{margin-top:22px;font-size:16px;color:var(--mute)}
 .tcard .by b{color:var(--ink)}
 @media(max-width:760px){.tcard{grid-template-columns:minmax(0,1fr)}.tcard figure{max-width:380px}}
-.proof{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
-.proof div{border:1.5px dashed var(--dk);border-radius:14px;background:var(--soft);aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:20px;font-size:15px;color:var(--mute)}
-.proof div.has{padding:0;overflow:hidden;border-style:solid;background:var(--bg)}
-.proof img{width:100%;height:100%;object-fit:contain}
-@media(max-width:760px){.proof{grid-template-columns:minmax(0,1fr)}}
 
 /* pricing */
 .offer{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--inv);color:var(--invink);border-radius:20px;overflow:hidden;border:1px solid var(--invline);box-shadow:0 30px 60px -30px rgba(47,102,216,.6)}
@@ -355,10 +350,6 @@ footer a:hover{color:var(--acc)}
         <p class="by"><b>Anna</b>, élève de l'accompagnement</p>
       </div>
     </div>
-    <div class="proof">
-      <div data-img="images/temoignage-2" data-alt="Progression d'un élève, témoignage 2">Emplacement témoignage n°2<br>capture + prénom + ELO avant / après</div>
-      <div data-img="images/temoignage-3" data-alt="Progression d'un élève, témoignage 3">Emplacement témoignage n°3<br>capture + prénom + ELO avant / après</div>
-    </div>
   </div>
 </section>
 
@@ -538,7 +529,7 @@ footer a:hover{color:var(--acc)}
   </ul>
 
   <h2>Destinataires</h2>
-  <p>Les données sont destinées au seul vendeur et à ses prestataires techniques : Stripe pour le paiement, <span class="b">plateforme de cours, outil du groupe privé, hébergeur</span>. Certains de ces prestataires peuvent transférer des données hors de l'Union européenne, avec des garanties appropriées (clauses contractuelles types de la Commission européenne ou décision d'adéquation).</p>
+  <p>Les données sont destinées au seul vendeur et à ses prestataires techniques : Stripe pour le paiement, Vercel pour l'hébergement du site, <span class="b">plateforme de cours, outil du groupe privé</span>. Certains de ces prestataires peuvent transférer des données hors de l'Union européenne, avec des garanties appropriées (clauses contractuelles types de la Commission européenne ou décision d'adéquation).</p>
 
   <h2>Durées de conservation</h2>
   <ul>
